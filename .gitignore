@@ -21,3 +21,10 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+
+# Avoid plaintext environment copies and backups
+.env.txt
+.env.*
+!.env.example
+*.pem
+*.key
